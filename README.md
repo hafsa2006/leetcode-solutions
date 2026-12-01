@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1732-find-the-highest-altitude](https://github.com/hafsa2006/leetcode-solutions/tree/master/1732-find-the-highest-altitude) |
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/hafsa2006/leetcode-solutions/tree/master/1886-determine-whether-matrix-can-be-obtained-by-rotation) |
 | [1929-concatenation-of-array](https://github.com/hafsa2006/leetcode-solutions/tree/master/1929-concatenation-of-array) |
+| [2614-prime-in-diagonal](https://github.com/hafsa2006/leetcode-solutions/tree/master/2614-prime-in-diagonal) |
 ## Hash Table
 |  |
 | ------- |
@@ -75,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/hafsa2006/leetcode-solutions/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/hafsa2006/leetcode-solutions/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [2485-find-the-pivot-integer](https://github.com/hafsa2006/leetcode-solutions/tree/master/2485-find-the-pivot-integer) |
+| [2614-prime-in-diagonal](https://github.com/hafsa2006/leetcode-solutions/tree/master/2614-prime-in-diagonal) |
 | [3848-check-digitorial-permutation](https://github.com/hafsa2006/leetcode-solutions/tree/master/3848-check-digitorial-permutation) |
 ## Binary Search
 |  |
@@ -161,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0204-count-primes](https://github.com/hafsa2006/leetcode-solutions/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/hafsa2006/leetcode-solutions/tree/master/0258-add-digits) |
+| [2614-prime-in-diagonal](https://github.com/hafsa2006/leetcode-solutions/tree/master/2614-prime-in-diagonal) |
 ## Queue
 |  |
 | ------- |
@@ -205,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0867-transpose-matrix](https://github.com/hafsa2006/leetcode-solutions/tree/master/0867-transpose-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/hafsa2006/leetcode-solutions/tree/master/1572-matrix-diagonal-sum) |
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/hafsa2006/leetcode-solutions/tree/master/1886-determine-whether-matrix-can-be-obtained-by-rotation) |
+| [2614-prime-in-diagonal](https://github.com/hafsa2006/leetcode-solutions/tree/master/2614-prime-in-diagonal) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
