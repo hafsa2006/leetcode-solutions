@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/hafsa2006/leetcode-solutions/tree/master/1886-determine-whether-matrix-can-be-obtained-by-rotation) |
 | [1929-concatenation-of-array](https://github.com/hafsa2006/leetcode-solutions/tree/master/1929-concatenation-of-array) |
 | [2614-prime-in-diagonal](https://github.com/hafsa2006/leetcode-solutions/tree/master/2614-prime-in-diagonal) |
+| [2761-prime-pairs-with-target-sum](https://github.com/hafsa2006/leetcode-solutions/tree/master/2761-prime-pairs-with-target-sum) |
 | [3115-maximum-prime-difference](https://github.com/hafsa2006/leetcode-solutions/tree/master/3115-maximum-prime-difference) |
 ## Hash Table
 |  |
@@ -79,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/hafsa2006/leetcode-solutions/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [2485-find-the-pivot-integer](https://github.com/hafsa2006/leetcode-solutions/tree/master/2485-find-the-pivot-integer) |
 | [2614-prime-in-diagonal](https://github.com/hafsa2006/leetcode-solutions/tree/master/2614-prime-in-diagonal) |
+| [2761-prime-pairs-with-target-sum](https://github.com/hafsa2006/leetcode-solutions/tree/master/2761-prime-pairs-with-target-sum) |
 | [3115-maximum-prime-difference](https://github.com/hafsa2006/leetcode-solutions/tree/master/3115-maximum-prime-difference) |
 | [3848-check-digitorial-permutation](https://github.com/hafsa2006/leetcode-solutions/tree/master/3848-check-digitorial-permutation) |
 ## Binary Search
@@ -168,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/hafsa2006/leetcode-solutions/tree/master/0258-add-digits) |
 | [0866-prime-palindrome](https://github.com/hafsa2006/leetcode-solutions/tree/master/0866-prime-palindrome) |
 | [2614-prime-in-diagonal](https://github.com/hafsa2006/leetcode-solutions/tree/master/2614-prime-in-diagonal) |
+| [2761-prime-pairs-with-target-sum](https://github.com/hafsa2006/leetcode-solutions/tree/master/2761-prime-pairs-with-target-sum) |
 | [3115-maximum-prime-difference](https://github.com/hafsa2006/leetcode-solutions/tree/master/3115-maximum-prime-difference) |
 ## Queue
 |  |
@@ -238,6 +241,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/hafsa2006/leetcode-solutions/tree/master/0204-count-primes) |
+| [2761-prime-pairs-with-target-sum](https://github.com/hafsa2006/leetcode-solutions/tree/master/2761-prime-pairs-with-target-sum) |
 ## Primality Test
 |  |
 | ------- |
