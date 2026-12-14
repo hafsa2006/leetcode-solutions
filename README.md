@@ -84,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/hafsa2006/leetcode-solutions/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/hafsa2006/leetcode-solutions/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/hafsa2006/leetcode-solutions/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2427-number-of-common-factors](https://github.com/hafsa2006/leetcode-solutions/tree/master/2427-number-of-common-factors) |
 | [2485-find-the-pivot-integer](https://github.com/hafsa2006/leetcode-solutions/tree/master/2485-find-the-pivot-integer) |
 | [2614-prime-in-diagonal](https://github.com/hafsa2006/leetcode-solutions/tree/master/2614-prime-in-diagonal) |
 | [2761-prime-pairs-with-target-sum](https://github.com/hafsa2006/leetcode-solutions/tree/master/2761-prime-pairs-with-target-sum) |
@@ -180,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/hafsa2006/leetcode-solutions/tree/master/0258-add-digits) |
 | [0866-prime-palindrome](https://github.com/hafsa2006/leetcode-solutions/tree/master/0866-prime-palindrome) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/hafsa2006/leetcode-solutions/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2427-number-of-common-factors](https://github.com/hafsa2006/leetcode-solutions/tree/master/2427-number-of-common-factors) |
 | [2614-prime-in-diagonal](https://github.com/hafsa2006/leetcode-solutions/tree/master/2614-prime-in-diagonal) |
 | [2761-prime-pairs-with-target-sum](https://github.com/hafsa2006/leetcode-solutions/tree/master/2761-prime-pairs-with-target-sum) |
 | [3115-maximum-prime-difference](https://github.com/hafsa2006/leetcode-solutions/tree/master/3115-maximum-prime-difference) |
@@ -254,6 +256,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/hafsa2006/leetcode-solutions/tree/master/0204-count-primes) |
+| [2427-number-of-common-factors](https://github.com/hafsa2006/leetcode-solutions/tree/master/2427-number-of-common-factors) |
 | [2761-prime-pairs-with-target-sum](https://github.com/hafsa2006/leetcode-solutions/tree/master/2761-prime-pairs-with-target-sum) |
 ## Primality Test
 |  |
@@ -274,9 +277,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1071-greatest-common-divisor-of-strings](https://github.com/hafsa2006/leetcode-solutions/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/hafsa2006/leetcode-solutions/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2427-number-of-common-factors](https://github.com/hafsa2006/leetcode-solutions/tree/master/2427-number-of-common-factors) |
 ## Greatest Common Divisor
 |  |
 | ------- |
 | [1071-greatest-common-divisor-of-strings](https://github.com/hafsa2006/leetcode-solutions/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/hafsa2006/leetcode-solutions/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2427-number-of-common-factors](https://github.com/hafsa2006/leetcode-solutions/tree/master/2427-number-of-common-factors) |
 <!---LeetCode Topics End-->
