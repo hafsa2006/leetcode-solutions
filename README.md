@@ -89,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2614-prime-in-diagonal](https://github.com/hafsa2006/leetcode-solutions/tree/master/2614-prime-in-diagonal) |
 | [2761-prime-pairs-with-target-sum](https://github.com/hafsa2006/leetcode-solutions/tree/master/2761-prime-pairs-with-target-sum) |
 | [3115-maximum-prime-difference](https://github.com/hafsa2006/leetcode-solutions/tree/master/3115-maximum-prime-difference) |
+| [3658-gcd-of-odd-and-even-sums](https://github.com/hafsa2006/leetcode-solutions/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3848-check-digitorial-permutation](https://github.com/hafsa2006/leetcode-solutions/tree/master/3848-check-digitorial-permutation) |
 ## Binary Search
 |  |
@@ -185,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2614-prime-in-diagonal](https://github.com/hafsa2006/leetcode-solutions/tree/master/2614-prime-in-diagonal) |
 | [2761-prime-pairs-with-target-sum](https://github.com/hafsa2006/leetcode-solutions/tree/master/2761-prime-pairs-with-target-sum) |
 | [3115-maximum-prime-difference](https://github.com/hafsa2006/leetcode-solutions/tree/master/3115-maximum-prime-difference) |
+| [3658-gcd-of-odd-and-even-sums](https://github.com/hafsa2006/leetcode-solutions/tree/master/3658-gcd-of-odd-and-even-sums) |
 ## Queue
 |  |
 | ------- |
