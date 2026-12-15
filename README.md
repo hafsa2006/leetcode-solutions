@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0724-find-pivot-index](https://github.com/hafsa2006/leetcode-solutions/tree/master/0724-find-pivot-index) |
 | [0735-asteroid-collision](https://github.com/hafsa2006/leetcode-solutions/tree/master/0735-asteroid-collision) |
 | [0867-transpose-matrix](https://github.com/hafsa2006/leetcode-solutions/tree/master/0867-transpose-matrix) |
+| [0908-smallest-range-i](https://github.com/hafsa2006/leetcode-solutions/tree/master/0908-smallest-range-i) |
 | [0918-maximum-sum-circular-subarray](https://github.com/hafsa2006/leetcode-solutions/tree/master/0918-maximum-sum-circular-subarray) |
 | [1089-duplicate-zeros](https://github.com/hafsa2006/leetcode-solutions/tree/master/1089-duplicate-zeros) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/hafsa2006/leetcode-solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -81,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/hafsa2006/leetcode-solutions/tree/master/0509-fibonacci-number) |
 | [0728-self-dividing-numbers](https://github.com/hafsa2006/leetcode-solutions/tree/master/0728-self-dividing-numbers) |
 | [0866-prime-palindrome](https://github.com/hafsa2006/leetcode-solutions/tree/master/0866-prime-palindrome) |
+| [0908-smallest-range-i](https://github.com/hafsa2006/leetcode-solutions/tree/master/0908-smallest-range-i) |
 | [1015-smallest-integer-divisible-by-k](https://github.com/hafsa2006/leetcode-solutions/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/hafsa2006/leetcode-solutions/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/hafsa2006/leetcode-solutions/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
