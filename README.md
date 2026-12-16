@@ -89,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/hafsa2006/leetcode-solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/hafsa2006/leetcode-solutions/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/hafsa2006/leetcode-solutions/tree/master/1523-count-odd-numbers-in-an-interval-range) |
+| [1922-count-good-numbers](https://github.com/hafsa2006/leetcode-solutions/tree/master/1922-count-good-numbers) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/hafsa2006/leetcode-solutions/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2413-smallest-even-multiple](https://github.com/hafsa2006/leetcode-solutions/tree/master/2413-smallest-even-multiple) |
 | [2427-number-of-common-factors](https://github.com/hafsa2006/leetcode-solutions/tree/master/2427-number-of-common-factors) |
@@ -169,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0326-power-of-three](https://github.com/hafsa2006/leetcode-solutions/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/hafsa2006/leetcode-solutions/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/hafsa2006/leetcode-solutions/tree/master/0509-fibonacci-number) |
+| [1922-count-good-numbers](https://github.com/hafsa2006/leetcode-solutions/tree/master/1922-count-good-numbers) |
 ## Divide and Conquer
 |  |
 | ------- |
