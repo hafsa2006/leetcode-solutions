@@ -13,11 +13,11 @@ public:
 
             if(n%2 == 1){
                 ans = (ans*x) % mod;
+                n--;
+            }else{
+                 x = (x*x )% mod ; 
+                n = n/2;
             }
-
-            x = (x*x )% mod ; 
-            n = n/2;
-
         }
 
 
