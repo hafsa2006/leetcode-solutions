@@ -82,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0342-power-of-four](https://github.com/hafsa2006/leetcode-solutions/tree/master/0342-power-of-four) |
 | [0365-water-and-jug-problem](https://github.com/hafsa2006/leetcode-solutions/tree/master/0365-water-and-jug-problem) |
 | [0412-fizz-buzz](https://github.com/hafsa2006/leetcode-solutions/tree/master/0412-fizz-buzz) |
+| [0507-perfect-number](https://github.com/hafsa2006/leetcode-solutions/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/hafsa2006/leetcode-solutions/tree/master/0509-fibonacci-number) |
 | [0728-self-dividing-numbers](https://github.com/hafsa2006/leetcode-solutions/tree/master/0728-self-dividing-numbers) |
 | [0866-prime-palindrome](https://github.com/hafsa2006/leetcode-solutions/tree/master/0866-prime-palindrome) |
