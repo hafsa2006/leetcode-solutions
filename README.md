@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/hafsa2006/leetcode-solutions/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/hafsa2006/leetcode-solutions/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/hafsa2006/leetcode-solutions/tree/master/0485-max-consecutive-ones) |
+| [0622-design-circular-queue](https://github.com/hafsa2006/leetcode-solutions/tree/master/0622-design-circular-queue) |
 | [0682-baseball-game](https://github.com/hafsa2006/leetcode-solutions/tree/master/0682-baseball-game) |
 | [0724-find-pivot-index](https://github.com/hafsa2006/leetcode-solutions/tree/master/0724-find-pivot-index) |
 | [0735-asteroid-collision](https://github.com/hafsa2006/leetcode-solutions/tree/master/0735-asteroid-collision) |
@@ -216,6 +217,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/hafsa2006/leetcode-solutions/tree/master/0387-first-unique-character-in-a-string) |
+| [0622-design-circular-queue](https://github.com/hafsa2006/leetcode-solutions/tree/master/0622-design-circular-queue) |
 | [0649-dota2-senate](https://github.com/hafsa2006/leetcode-solutions/tree/master/0649-dota2-senate) |
 | [0918-maximum-sum-circular-subarray](https://github.com/hafsa2006/leetcode-solutions/tree/master/0918-maximum-sum-circular-subarray) |
 ## Prefix Sum
@@ -333,4 +335,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0365-water-and-jug-problem](https://github.com/hafsa2006/leetcode-solutions/tree/master/0365-water-and-jug-problem) |
+## Linked List
+|  |
+| ------- |
+| [0622-design-circular-queue](https://github.com/hafsa2006/leetcode-solutions/tree/master/0622-design-circular-queue) |
+## Design
+|  |
+| ------- |
+| [0622-design-circular-queue](https://github.com/hafsa2006/leetcode-solutions/tree/master/0622-design-circular-queue) |
 <!---LeetCode Topics End-->
